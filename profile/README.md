@@ -170,10 +170,10 @@ Join the conversation through GitHub Discussions.
 
 ### Developing tools. Empowering contributors.
 
-**ID Wikipedia Community**
+**Indonesian Wikipedia Community**
 
-*An independent open-source initiative for the Indonesian Wikipedia community.*
+*An independent open-source initiative for the Indonesian Wikipedia.*
 
-<sub>Not an official representative or endorsement of the Wikimedia Foundation or any Wikimedia affiliate.</sub>
+<sub>Not an official representative or endorsement of the Wikimedia Foundation or any Wikimedia affiliates.</sub>
 
 </div>
