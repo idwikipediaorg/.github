@@ -95,7 +95,7 @@ Our repositories contain tools and projects developed or maintained by the commu
 <tr>
 <td>
 
-**[LTA ID Wiki](https://github.com/idwikipediaorg/ltaidwiki)**
+**[LTA IDWIKI](https://github.com/idwikipediaorg/ltaidwiki)**
 
 </td>
 <td>Tools related to long-term abuse private database on Indonesian Wikipedia</td>
@@ -122,30 +122,6 @@ You can participate by:
 
 **You do not need to be an organization member to contribute to public repositories.**
 
-### Contribution Workflow
-
-```text
-  Identify a Problem
-         │
-         ▼
-    Open an Issue
-         │
-         ▼
-   Discuss & Plan
-         │
-         ▼
-   Submit a Pull Request
-         │
-         ▼
-    Review & Testing
-         │
-         ▼
-       Merge
-         │
-         ▼
-   Release & Maintain
-```
-
 Start here:
 
 - [Contribution Guidelines](https://github.com/idwikipediaorg/.github/blob/main/CONTRIBUTING.md)
@@ -154,7 +130,7 @@ Start here:
 
 ## Governance
 
-ID Wikipedia Community follows a community-driven governance model.
+Indonesian Wikipedia Community follows a community-driven governance model.
 
 | Area | Policy |
 |---|---|
@@ -173,18 +149,17 @@ See our [Governance Policy](https://github.com/idwikipediaorg/.github/blob/main/
 
 | Principle | Commitment |
 |:---:|---|
-| 🌐 | **Open Collaboration** — Development through community participation. |
-| 🔍 | **Transparency** — Decisions and changes should be traceable. |
-| 🧩 | **Maintainability** — Software should be understandable and sustainable. |
-| 🛡️ | **Responsibility** — Security, privacy, and responsible automation matter. |
-| 📖 | **Documentation** — Knowledge should be accessible to contributors. |
+| 👥 | **Open Collaboration**: Development through community participation. |
+| 🔍 | **Transparency**: Decisions and changes should be traceable. |
+| 🧩 | **Maintainability**: Software should be understandable and sustainable. |
+| 🛡️ | **Responsibility**: Security, privacy, and responsible automation matter. |
+| 📖 | **Documentation**: Knowledge should be accessible to contributors. |
 
 </div>
 
 ## Community Discussions
 
 Have an idea, question, or project proposal?
-
 Join the conversation through GitHub Discussions.
 
 [![Join Discussions](https://img.shields.io/badge/Join-Community%20Discussions-247BA0?style=for-the-badge&logo=github)](https://github.com/orgs/idwikipediaorg/discussions)
