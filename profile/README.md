@@ -1,10 +1,12 @@
+<div align="center">
+<img src="/assets/logo.png" width="100" height="100" />
+</div>
+
 # Indonesian Wikipedia Community
 
 <div align="center">
-
 <img src="https://img.shields.io/badge/OPEN%20SOURCE-COMMUNITY-102A43?style=for-the-badge&logo=github&logoColor=white" alt="Open Source Community" />
 <img src="https://img.shields.io/badge/INDONESIAN-WIKIPEDIA-247BA0?style=for-the-badge&logo=wikipedia&logoColor=white" alt="Indonesian Wikipedia" />
-
 <br />
 
 ### Tools for a better Wikipedia
@@ -167,6 +169,8 @@ Join the conversation through GitHub Discussions.
 ---
 
 <div align="center">
+
+<img src="/assets/logo.png" width="75" height="75" />
 
 ### Developing tools. Empowering contributors.
 
